@@ -13,7 +13,7 @@ print("Course Tuple:", course)
 # Write text file
 with open("students.txt", "w") as file:
     for student in students:
-    file.write(str(student) + "\n")
+        file.write(str(student) + "\n")
 
 # Write CSV file
 with open("students.csv", "w", newline="") as file:
